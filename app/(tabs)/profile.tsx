@@ -9,7 +9,7 @@ return(
 <Text style={{fontSize:45}}>Profile</Text>
 
 <Text>Name:Yash Agarwal</Text>
-<Text>Email: sagarchaurasia09@gmail.com</Text>
+<Text>Email:E23CSEU0426@bennett.edu.in</Text>
 
 </View>
 
